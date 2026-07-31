@@ -5,13 +5,30 @@ function DetailPage() {
     const { id } = useParams();
 
     return (
-        <div>
+
+        <div style={{ padding: "20px" }}>
 
             <h2>Chi tiết phim</h2>
 
-            <p>Mã phim: {id}</p>
+            <hr />
+
+            <p><strong>Mã phim:</strong> {id}</p>
+
+            <p><strong>Tên phim:</strong> Avatar</p>
+
+            <p><strong>Thể loại:</strong> Khoa học viễn tưởng</p>
+
+            <p><strong>Năm phát hành:</strong> 2022</p>
+
+            <p><strong>Mô tả:</strong></p>
+
+            <p>
+                Bộ phim kể về cuộc chiến giữa con người và tộc Na'vi
+                trên hành tinh Pandora.
+            </p>
 
         </div>
+
     );
 
 }
