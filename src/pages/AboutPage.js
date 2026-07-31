@@ -5,8 +5,22 @@ function AboutPage() {
 
             <p>
                 Website được xây dựng bằng ReactJS
-                trong môn Phát triển Web.
+                trong môn Lập Trình Trên Thiết Bị Di Động.
             </p>
+
+            <h3>Thành viên</h3>
+
+      <ul>
+        <li>Team Lead: Nguyễn Thế Hiển</li>
+        <li>Thành viên A: Nguyễn Thế Hiển</li>
+        <li>Thành viên B: Nguyễn Thế Hiển</li>
+        <li>Thành viên C: Nguyễn Thế Hiển</li>
+        <li>Thành viên D: Nguyễn Thế Hiển</li>
+      </ul>
+
+      <p>
+        GitHub: capyboii
+      </p>
         </div>
     );
 }
