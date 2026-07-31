@@ -2,7 +2,7 @@ function Footer() {
     return (
         <footer>
             <hr />
-            <p>© 2026 Movie Website</p>
+            <p>© 2026 Movie Website - Member A</p>
         </footer>
     );
 }
