@@ -7,6 +7,7 @@ function AboutPage() {
                 Website được xây dựng bằng ReactJS
                 trong môn Lập Trình Trên Thiết Bị Di Động.
             </p>
+            <p>Website được thực hiện với ReactJS.</p>
 
             <h3>Thành viên</h3>
 
