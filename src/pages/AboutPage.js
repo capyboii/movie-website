@@ -7,7 +7,8 @@ function AboutPage() {
                 Website được xây dựng bằng ReactJS
                 trong môn Lập Trình Trên Thiết Bị Di Động.
             </p>
-
+                
+            <p>Demo Cherry Pick</p>
             <h3>Thành viên</h3>
 
       <ul>
